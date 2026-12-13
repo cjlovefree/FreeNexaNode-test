@@ -1,4 +1,4 @@
-name: Deploy NexaCloud
+name: Deploy NexaCloud cjtest
 on:
   push:
     branches: [main]
